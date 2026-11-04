@@ -94,7 +94,7 @@ Examples of what you can tinker entering the rabbit hole (Image credit: Raphaël
 - [gameboy-camera-image-extractor](https://github.com/thies4321/gameboy-camera-image-extractor) by thies4321, a PHP library for extracting Game Boy Camera photos from a save ram (.sav) file and writing them in the PNG format.
 - [GB Cam Lab](https://github.com/RomanObaraz/gb-cam-lab) by RomanObaraz, a simple tool for exporting and editing photos from Gameboy Camera save files. Just drop your saves and enjoy your pictures !
 - [Game Boy Camera save RAM photo to PNG](https://github.com/raphnet/gbcam2png) by raphnet, a command-line tool for extracting Game Boy Camera photos from a save ram (.sav) file and writing them in the PNG format.
-- [Game Boy Camera format converter](https://github.com/mjcw88/game-boy-camera-format-converter) by mjcw88, A simple image format converter for the Game Boy Camera and BennVenn Joey Jr.
+- [Game Boy Camera format converter](https://github.com/mjcw88/game-boy-camera-format-converter) by thriftymeerkat, a simple image format converter for the Game Boy Camera and BennVenn Joey Jr.
 - [DMG DarkRoom](https://github.com/clickysteve/dmg-darkroom) by clickysteve, [online utility](https://dmgdarkroom.allmyfriendsarejpegs.com/) to extract Game Boy camera saves and process them in interesting ways.
 - [GB Storage](https://github.com/MaddoScientisto/GB-Storage) by MaddoScientisto, a Game Boy camera storage system API and frontend built with ASP.NET Core.
 - [gbacam](https://github.com/Alexsandr0x/gbacam) by Alexsandr0x, a basic Python project to experiment with real-time access to the memory of the Nintendo Game Boy Camera cartridge.
