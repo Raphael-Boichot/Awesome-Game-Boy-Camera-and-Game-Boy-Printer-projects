@@ -225,6 +225,7 @@ Examples of what you can tinker entering the rabbit hole (Image credit: Raphaël
 - [GB Printer Emulator v1.0](https://hh.gbdev.io/game/gb-printer-emulator-v1-0), a ROM replacing the Game Boy Printer by a Game Boy display, by Jeff Frohwein.
 - [GBC Windows](https://archive.org/details/gbcwindows) by Rubenretro, developped with GB Studio - A spoof of Windows 3.1 with a printer function that works, mostly.
 - [QR Paint](https://bbbbbr.itch.io/game-boy-qr-paint) by bbbbbr, draw on the Game Boy and share it directly using a QR Code or a Game Boy Printer !
+- [Label Boy](https://www.gameboymuseum.com/single-post/game-boy-printer-label-maker) by Dr. Marcel Pflug (?), a cool Game Boy Printer sticker software.
 
 As more and more homebrew projects use the printer function thanks to GB Studio dedicated library and GBDK support, I'm probably still behind on the list.
 
