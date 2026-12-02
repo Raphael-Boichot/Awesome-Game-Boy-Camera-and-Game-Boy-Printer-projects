@@ -262,6 +262,7 @@ Some brands of 38 mm thermal papers feature pre-cut sticky labels, but based on 
 - [Game Boy Camera Club Telegram](https://t.me/gameboycamera) (about 100+ users), the Gameboy Camera lair for Hackers and Enthusiasts. Most big guns in the topic are yet members. Server is more or less active depending on actualities.
 
  ## Interesting articles/sites and miscellaneous stuff
+- [Photograph Differently.](https://pierrebanwarth.com/), another way to photograph concerts and transform images made with a Game Boy Camera, from movement to physical print.
 - [GameBoy Camera Telegram Bot](https://github.com/tsMartin/gameboy_camera_control) by tsMartin, a Node.js script that allows you to remotely control video and photo capture from a GameBoy Camera connected via USB.
 - [Game Boy Camera+ Mod](https://gbstudiocentral.com/tips/game-boy-camera-mod/) by Martin Cremerius-Gauer, quite comprenhensive guide for this mod.
 - [PicNRec for Everyone](https://nyuu.page/projects/picnrec/), by nyuu. A Linux library for interacting with the PicNRec, a CLI interface, and a GUI interface, intead of using native Windows.
