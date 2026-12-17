@@ -102,12 +102,15 @@ Examples of what you can tinker entering the rabbit hole (Image credit: Raphaël
 - [gb_camera](https://github.com/neppermintp/gb_camera) by neppermintp, a tool for managing GameBoy Camera dumps.
 - [pocket-camera-save-parser](https://github.com/egorkaru/pocket-camera-save-parser) by egorkaru, a parser for Pocket Camera & Game Boy Camera save file.
 - [Py Gbcam Extractor](https://gitlab.com/DasMoorhuhn/py-gbcam-extractor) by DasMoorhuhn, yet another Gameboy Camera savestate extratcor.
+
+## Extract pictures with nothing
+- [The Game Boy Camera Picture Extractor](https://github.com/tjcouch1/game-boy-camera-picture-extractor) by tjcouch1, Extracts and cleans a Game Boy Camera image from a screen capture.
+- [Revelador GB](https://github.com/bignumber4/revelador-gb) by bignumber4, get your Game Boy Camera pictures out with nothing but the Game Boy and your phone.
  
 ## Pixels art tools
 - [Gameboy Camera Frame Editor](https://github.com/nilltronic/Gameboy_Camera_Frame_Editor) by nilltronic, a "quick and dirty" way of designing your own Gameboy camera frames, without the need of image editing software.
 - [Gameboy Camera Wi-Fi Printer Homepage](https://github.com/nilltronic/wifiprinter) by nilltronic, Gameboy camera Wi-Fi printer webpages.
 - [Gallery for Gameboy Camera](https://github.com/ljvmiranda921/gallery) by ljvmiranda921, online showcase of photos using the Game Boy Camera. Looks neat in the example.
-- [The Game Boy Camera Picture Extractor](https://github.com/tjcouch1/game-boy-camera-picture-extractor) by tjcouch1, Extracts and cleans a Game Boy Camera image from a screen capture. Very active project.
 - [GB Cam Formatter](https://github.com/baronunread/gbcam-formatter) by baronunread, bulk-format Game Boy Camera photos in [your browser](https://baronunread.github.io/gbcam-formatter/). Runs entirely client-side. No uploads, no server.
 - [Contact Sheet](https://github.com/cristofercruz/gb-gallery-plugin-contact-sheet) by cristofercruz, a [GB‑Printer Web](https://github.com/HerrZatacke/gb-printer-web) plugin that let you arrange a selection of images into a single contact sheet (a grid of numbered thumbnails) and download it as PNG / JPG / WebP.
 - [Game Boy Camera processing](https://github.com/AnnetteBalaschak/Joey-Jr-Game-Boy-Camera-Processing) by AnnetteBalaschak, Upscales and recolors a set of images captured on the Game Boy Camera.
