@@ -31,7 +31,7 @@ Examples of what you can tinker entering the rabbit hole (Image credit: Raphaël
 - The [first project of flashable camera](https://github.com/HDR/Gameboy-Camera-Flashcart) Regular size board, dual ROM bank.
 - [Game Boy Mini Camera](https://github.com/gameboycamera/game-boy-mini-camera) by gameboycamera (mini size board) and custom [stickers](https://github.com/supertazon/Game-Boy-Mini-Camera-Famicom-styled-label).
 - [PicNRec AIO](https://shop.insidegadgets.com/product/gameboy-camera-picnrec-aio/), a combined all-in-one (AIO) PicNrec + flashable camera and the plain [Gameboy Camera Flash Cart](https://shop.insidegadgets.com/product/gameboy-camera-flash-cart/) (basically the AIO less the [PicNRec](https://shop.insidegadgets.com/product/gameboy-camera-picnrec/)), by InsideGadget (regular size board).
-- [A MAC-GBD replica of the Game Boy Camera](https://github.com/krovma/pocket-free-cam/tree/master) by krovma. In its current state, hard to build without doing educated guesses.
+- [A MAC-GBD replica of the Game Boy Camera](https://github.com/krovma/pocket-free-cam/tree/master) by krovma. Give life again to your pile of spares from the junkbox!
 - [BerryMG](https://github.com/kurogedelic/BerryMG) by kurogedelic, a RP2354 cartridge for the Game Boy and Game Boy Color with planned sensor support, stay tuned.
 
 ## FRAM mod
